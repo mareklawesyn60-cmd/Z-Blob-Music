@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_turntable_label">Gramofon</string>
+    <string name="widget_turntable_description">Okładka albumu z odtwarzaniem i przewijaniem</string>
+    <string name="widget_playlists_label">Playlisty</string>
+    <string name="widget_playlists_description">Teraz odtwarzane ze sterowaniem, nad ostatnio dodanymi</string>
+    <string name="widget_insights_label">Statystyki słuchania</string>
+    <string name="widget_insights_description">Czas słuchania, liczba odtworzeń oraz najczęstsze utwory i wykonawcy z 30 dni</string>
+    <string name="widget_insights_time">czas słuchania</string>
+    <string name="widget_insights_plays">odtworzeń</string>
+    <string name="widget_insights_top_songs">Najczęstsze utwory · 30 dni</string>
+    <string name="widget_insights_top_artists">Najczęstsi wykonawcy · 30 dni</string>
+    <string name="widget_recently_added">Ostatnio dodane</string>
+    <string name="qs_tile_recognize_song">Rozpoznaj utwór</string>
+    <string name="cd_previous">Poprzedni</string>
+    <string name="cd_next">Następny</string>
+    <string name="notification_followed_artists">Nowości obserwowanych wykonawców</string>
+    <string name="notification_followed_artists_description">Ten kanał wysyła powiadomienie, gdy obserwowani wykonawcy wydadzą nową muzykę</string>
+    <string name="notification_blog">Aktualności z bloga</string>
+    <string name="notification_blog_description">Powiadamia, gdy ukaże się nowy wpis na blogu</string>
+</resources>
